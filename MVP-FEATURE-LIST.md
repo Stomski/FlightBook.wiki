@@ -1,7 +1,4 @@
 
-
-## User Experience for Flight Log App
-
 ### 1. Account Management and Guest Access
 - **Account Creation, Log In, and Log Out**
   - Users can sign up, log in, and log out.
