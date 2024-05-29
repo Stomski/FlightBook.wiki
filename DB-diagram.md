@@ -1,1 +1,1 @@
-![DB diagram](https://github.com/Stomski/FlightBook/assets/52815066/abfa1b81-4c05-40f1-a216-f2a12e34c846)
+![Untitled](https://github.com/Stomski/FlightBook/assets/52815066/0754daa1-068a-4a59-a54c-bc50d380e3eb)
